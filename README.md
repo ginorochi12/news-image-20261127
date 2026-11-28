@@ -3,9 +3,9 @@
 A one-page newspaper front page that sums up the world news of Friday
 27 November 2026, drawn by a small Python program.
 
-![make.fun competition](https://make.fun/badge/news-image-20261127.svg)
-![rank](https://make.fun/badge/news-image-20261127/ginorochi12/news-image-20261127/rank.svg)
-![reward](https://make.fun/badge/news-image-20261127/ginorochi12/news-image-20261127/reward.svg)
+[![make.fun · news-image-20261127](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![rank](https://make.fun/badge/news-image-20261127/ginorochi12/news-image-20261127/rank.svg)](https://make.fun/bounty/news-image-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![reward](https://make.fun/badge/news-image-20261127/ginorochi12/news-image-20261127/reward.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
 
 Competition: https://make.fun/bounty/news-image-20261127
 
